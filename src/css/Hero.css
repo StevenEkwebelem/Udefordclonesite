@@ -1,0 +1,93 @@
+.Hero_section_wrapper {
+  width: 100%;
+  height: 90vh;
+  /* background-color: cadetblue; */
+  background: url("../assets/Herobgimg_files/EduFord_files/background-BynlMaDr.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.Hero_content {
+  width: 100%;
+  height: 100%;
+  /* background-color: aqua; */
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+}
+
+.Hero_conten_text {
+  width: 94%;
+  height: 80%;
+  /* background-color: antiquewhite; */
+  font-family: "Josefin Sans", sans-serif;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2.5rem;
+  color: white;
+
+  h1 {
+    text-align: center;
+    font-size: 40px;
+  }
+
+  p {
+    text-align: center;
+    font-size: 17px;
+  }
+}
+.btn {
+  align-self: center;
+  font-size: 14px;
+  width: 15.5%;
+  color: white;
+  border-radius: 5px;
+  height: 3rem;
+  /* border: 3px solid white; */
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  transition: all 650ms ease-in-out;
+  background-color: #df3535;
+
+  &:hover {
+    /* transform: scale(350ms); */
+    /* background-color: skyblue; */
+    color: #fff;
+    border: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .Hero_conten_text {
+    height: 65%;
+    gap: 2rem;
+    h1 {
+      font-size: 50px;
+    }
+    p {
+      font-size: 15px;
+    }
+  }
+
+  .btn {
+    width: 27%;
+  }
+}
+
+@media screen and (max-width: 426px) {
+  .Hero_conten_text {
+    height: 90%;
+    h1 {
+    }
+    p {
+      font-size: 14.8px;
+    }
+  }
+
+  .btn {
+    width: 45%;
+  }
+}

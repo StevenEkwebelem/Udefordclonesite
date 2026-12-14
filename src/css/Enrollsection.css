@@ -1,0 +1,76 @@
+.enroll_section_wrapper {
+  width: 100%;
+  /* height: max-content; */
+  height: max-content;
+  background-color: antiquewhite;
+}
+
+.enroll_wrapper {
+  width: 100%;
+  height: 100vh;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.enroll_container {
+  width: 95%;
+  height: 65%;
+  border-radius: 10px;
+  background-color: blueviolet;
+  background-image: url("../assets/Herobgimg_files/EduFord_files/meeting-Bn2FMaKc.png");
+  background-size: cover;
+  /* object-fit: contain; */
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  gap: 2rem;
+  flex-direction: column;
+  justify-content: center;
+  font-family: "Josefin Sans", sans-serif;
+
+  h1 {
+    text-align: center;
+    color: white;
+  }
+
+  .btn {
+    text-align: center;
+    color: white;
+    padding: 0.8rem;
+
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease;
+
+    &:hover {
+      transition: translateY(-4px) scale(1.05);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+      background: #ff6f3a;
+    }
+  }
+}
+
+.enroll_container_two {
+  width: 95%;
+  height: 65%;
+  border-radius: 10px;
+  background-color: blueviolet;
+  background-image: url("../assets/Herobgimg_files/EduFord_files/contactImg-BcXMnb_8.jpg");
+  background-size: cover;
+  /* object-fit: contain; */
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  justify-content: center;
+  font-family: "Josefin Sans", sans-serif;
+
+  h1 {
+    font-size: 50px;
+    text-align: center;
+    color: white;
+  }
+}

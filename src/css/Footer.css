@@ -1,0 +1,153 @@
+.Footer_section_wrapper {
+  width: 100%;
+  height: max-content;
+  background-color: #222222;
+  padding-top: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.footer_texts {
+  width: 85%;
+  height: 38vh;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  font-family: "Josefin Sans", sans-serif;
+}
+
+.ude_ford {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  h1 {
+    font-weight: 800;
+    font-size: 30px;
+    color: white;
+  }
+
+  span {
+    color: #f34236;
+  }
+
+  p {
+    line-height: 25px;
+    color: #adadac;
+  }
+}
+
+.footer_list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  h3 {
+    color: white;
+    font-size: 17px;
+    border-bottom-width: 40px;
+    /* border-bottom: 3px solid #f34236; */
+  }
+
+  ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    li {
+      color: #adadac;
+    }
+
+    span {
+      color: #f34236;
+    }
+  }
+}
+
+.footer_content_main {
+  width: 80%;
+  height: 100%;
+  background-color: #222222;
+}
+
+.footer_bottom {
+  border-top: 1px solid #9d9995;
+  width: 100%;
+  height: 50px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+
+  p {
+    color: #adadac;
+  }
+}
+
+.footer_header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bottom_line {
+  width: 40px;
+  color: #f34236;
+}
+
+@media screen and (max-width: 1024px) {
+  .footer_texts {
+    width: 100%;
+    height: 40vh;
+  }
+
+  .ude_ford {
+    h1 {
+      font-size: 25px;
+    }
+    p {
+      font-size: 14px;
+    }
+  }
+
+  .footer_list {
+    h3 {
+      font-size: 15.5px;
+    }
+
+    ul {
+      li {
+        font-size: 13.5px;
+      }
+    }
+  }
+
+  .footer_bottom {
+    p {
+      font-size: 14.7px;
+    }
+  }
+}
+
+@media screen and (max-width: 769px) {
+  .footer_texts {
+    width: 70%;
+    gap: 15px;
+    height: 85vh;
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .footer_content_main {
+    height: 150vh;
+    /* background: yellow; */
+    align-content: flex-end;
+  }
+  .ude_ford {
+    height: 30%;
+    /* background: green; */
+  }
+  .footer_texts {
+    height: 60%;
+  }
+}

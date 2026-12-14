@@ -1,0 +1,56 @@
+.campus_location_wrapper {
+  width: 27%;
+  height: 55vh;
+  background-color: darkgray;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  transition: all 350ms ease-in;
+
+  img {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+  }
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(230, 140, 130, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+
+  &:hover {
+    opacity: 1;
+  }
+
+  span {
+    font-size: 20px;
+    font-family: "Josefin Sans", sans-serif;
+    color: #fff;
+    letter-spacing: 3px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .campus_location_wrapper {
+    width: 40%;
+    height: 40vh;
+  }
+}
+
+@media screen and (max-width: 426px) {
+  .campus_location_wrapper {
+    width: 90%;
+    height: 40vh;
+  }
+}

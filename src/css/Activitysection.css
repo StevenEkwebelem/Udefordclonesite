@@ -1,0 +1,83 @@
+.Activity_section_wrapper {
+  width: 100%;
+  height: max-content;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+}
+
+.Activity_section_main {
+  width: 80%;
+  height: max-content;
+  background-color: transparent;
+}
+
+.Activity_section_header {
+  width: 100%;
+  height: 25vh;
+  background-color: white;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: "Josefin Sans", sans-serif;
+
+  h2 {
+    font-size: 30px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+}
+
+.activities {
+  width: 100%;
+  height: 57vh;
+  display: flex;
+}
+
+@media screen and (max-width: 1024px) {
+  .activities {
+    height: 108vh;
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (max-width: 769px) {
+  .Activity_section_main {
+    width: 100%;
+  }
+  /* 
+  .activities {
+  } */
+}
+
+@media screen and (max-width: 426px) {
+  .Activity_section_main {
+    height: 150vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .Activity_section_header {
+    width: 100%;
+    height: 30vh;
+    align-items: center;
+    h2 {
+      font-size: 25px;
+    }
+
+    p {
+      font-size: 14px;
+    }
+  }
+
+  .activities {
+    width: 100%;
+    flex-flow: column;
+  }
+}
